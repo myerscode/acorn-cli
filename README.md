@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/acorn-cli-banner-dark.png">
+  <img alt="acorn-cli" src="art/acorn-cli-banner-light.png">
+</picture>
+
 [![Latest Stable Version](https://poser.pugx.org/myerscode/acorn-cli/v/stable)](https://packagist.org/packages/myerscode/acorn-cli)
 [![Total Downloads](https://poser.pugx.org/myerscode/acorn-cli/downloads)](https://packagist.org/packages/myerscode/acorn-cli)
 [![PHP Version Require](http://poser.pugx.org/myerscode/acorn-cli/require/php)](https://packagist.org/packages/myerscode/acorn-cli)
