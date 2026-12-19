@@ -10,10 +10,6 @@
 [![Tests](https://github.com/myerscode/acorn-cli/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/myerscode/acorn-cli/actions/workflows/tests.yml)
 [![codecov](https://codecov.io/gh/myerscode/acorn-cli/graph/badge.svg)](https://codecov.io/gh/myerscode/acorn-cli)
 
-# Acorn CLI
-
-> A CLI tool for working with Acorn apps
-
 Use this tool to create new Acorn apps or resources in existing ones.
 
 ## Requirements
